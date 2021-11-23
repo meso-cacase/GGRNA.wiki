@@ -2,6 +2,7 @@
 
 | Date | News |
 | :--- | :--- |
+| 2021-11-23 | Database updated to RefSeq rel. 208 (Sep, 2021). |
 | 2021-09-16 | Database updated to RefSeq rel. 207 (Jul, 2021). |
 | 2021-06-08 | Database updated to RefSeq rel. 206 (May, 2021). |
 | 2021-03-25 | Database updated to RefSeq rel. 205 (Mar, 2021). |
