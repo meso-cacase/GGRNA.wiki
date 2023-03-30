@@ -2,6 +2,8 @@
 
 | Date | News |
 | :--- | :--- |
+| 2023-03-30 | The new logo for GGRNA is out. |
+| 2023-03-30 | Database updated to RefSeq rel. 216 (Jan, 2023). |
 | 2023-01-18 | Database updated to RefSeq rel. 215 (Nov, 2022). |
 | 2022-10-27 | Database updated to RefSeq rel. 214 (Sep, 2022). |
 | 2022-09-08 | Database updated to RefSeq rel. 213 (Jul, 2022). |
@@ -80,7 +82,7 @@
 | 2011-07-27 | <i>X. tropicalis</i> (frog) and <i>O. sativa</i> (rice) are available.<br>Updated to RefSeq rel. 48 (Jul, 2011). |
 | 2011-07-04 | English page launched. |
 
-Copyright &copy; 2011-2021 Yuki Naito
+Copyright &copy; 2011-2023 Yuki Naito
  ([@meso_cacase](https://twitter.com/meso_cacase)) at  
 Database Center for Life Science ([DBCLS](https://dbcls.rois.ac.jp/index-en.html)), Japan.  
 Licensed under Creative Commons Attribution 4.0 International License ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en)).
