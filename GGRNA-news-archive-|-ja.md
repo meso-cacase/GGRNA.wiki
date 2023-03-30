@@ -2,6 +2,10 @@
 
 | 更新日      | 内容 |
 | :--------- | :--- |
+
+| 2023-03-30 | GGRNAの新しいロゴを公開 |
+| 2023-03-30 | データベースをRefSeq rel. 216 (Jan, 2023) に更新 |
+
 | 2023-01-18 | データベースをRefSeq rel. 215 (Nov, 2022) に更新 |
 | 2022-10-27 | データベースをRefSeq rel. 214 (Sep, 2022) に更新 |
 | 2022-09-08 | データベースをRefSeq rel. 213 (Jul, 2022) に更新 |
@@ -94,7 +98,7 @@
 | 2011-05-16 | ヒットした部分の周辺を要約して表示 |
 | 2011-05-11 | 検索結果をランキング<br>- 例えば`vim`を検索すると<br>&emsp;Kivimaki,M とかアミノ酸配列の WVVIMM などが2696件ヒット<br>→ そんな場合は`symbol:vim`の結果が上位にヒットするように改善する<br>- `fgf1`で検索した場合に FGF17 とか FGF13 よりも FGF1 を上位に表示したい |
 
-Copyright &copy; 2011-2021 Yuki Naito
+Copyright &copy; 2011-2023 Yuki Naito
  ([@meso_cacase](https://twitter.com/meso_cacase)) at  
 Database Center for Life Science ([DBCLS](https://dbcls.rois.ac.jp/)), Japan.  
 Licensed under Creative Commons Attribution 4.0 International License ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)).
