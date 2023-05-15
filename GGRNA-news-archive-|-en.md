@@ -2,6 +2,7 @@
 
 | Date | News |
 | :--- | :--- |
+| 2023-05-15 | Database updated to RefSeq rel. 217 (Mar, 2023). |
 | 2023-03-30 | The new logo for GGRNA is out. |
 | 2023-03-30 | Database updated to RefSeq rel. 216 (Jan, 2023). |
 | 2023-01-18 | Database updated to RefSeq rel. 215 (Nov, 2022). |
